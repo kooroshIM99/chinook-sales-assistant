@@ -1,0 +1,32 @@
+{
+  "messages": [
+    {
+      "id": "msg-rfq-luis-001",
+      "from": "Luís Gonçalves <luisg@embraer.com.br>",
+      "to": "Jane Peacock <jane@chinook.example>",
+      "subject": "RFQ: AC/DC tracks for our aviation event",
+      "received_at": "2026-08-10T09:15:00Z",
+      "read": false,
+      "body": "Hi Jane,\n\nPlease quote 25 copies of ‘For Those About To Rock (We Salute You)’ and 30 copies of ‘Balls to the Wall’. We need 55 tracks in total for an internal aviation event. Please include any applicable volume discount and the final total.\n\nThanks,\nLuís Gonçalves"
+    },
+    {
+      "id": "msg-rfq-new-002",
+      "from": "Ada Moreno <ada.moreno@northstar.example>",
+      "to": "Jane Peacock <jane@chinook.example>",
+      "subject": "New customer quote request",
+      "received_at": "2026-08-11T13:40:00Z",
+      "read": false,
+      "body": "Hello Jane,\n\nNorthstar Events would like a quote for 10 copies of ‘Princess of the Dawn’. We are a new customer. My name is Ada Moreno, company Northstar Events, based in Toronto, Canada. Please create our customer record if needed and prepare a quote.\n\nRegards,\nAda"
+    },
+    {
+      "id": "msg-general-003",
+      "from": "Chinook Operations <ops@chinook.example>",
+      "to": "Jane Peacock <jane@chinook.example>",
+      "subject": "Office maintenance reminder",
+      "received_at": "2026-08-12T07:30:00Z",
+      "read": false,
+      "body": "The office network maintenance window is Saturday at 02:00 UTC. No action is required."
+    }
+  ],
+  "drafts": []
+}
